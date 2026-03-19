@@ -2,7 +2,7 @@ import os
 from azure.ai.inference import ChatCompletionsClient
 from azure.core.credentials import AzureKeyCredential
 
-api_key = "***REMOVED***" #os.getenv("AZURE_INFERENCE_CREDENTIAL", '')
+api_key = os.getenv("AZURE_INFERENCE_CREDENTIAL", "")
 if not api_key:
   raise Exception("A key should be provided to invoke the endpoint")
 
